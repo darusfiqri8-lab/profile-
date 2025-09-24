@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ujian Online</title>
+    <link rel="stylesheet" href="style.css"> </head>
+<body>
+
+<div id="login-page">
+    <h2>Login Ujian Online</h2>
+    <p class="error-message" id="errorMessage">Username atau password salah. Coba lagi.</p>
+    <input type="text" id="username" placeholder="Username" required>
+    <input type="password" id="password" placeholder="Password" required>
+    <button onclick="login()">Login</button>
+</div>
+
+<div id="exam-page">
+    <h1>Ujian Mata Pelajaran Fisika</h1>
+    <div class="header-info">
+        <span>Nama: **<span id="student-name"></span>**</span>
+        <span>Waktu Tersisa: **<span id="timer">10:00</span>**</span>
+    </div>
+
+    <form id="quiz-form">
+        <div class="question-box">
+            <p>1. Berapakah nilai percepatan gravitasi di permukaan bumi?</p>
+            <div class="options">
+                <label><input type="radio" name="q1" value="A"> A. 9,8 m/s²</label>
+                <label><input type="radio" name="q1" value="B"> B. 10 m/s²</label>
+                <label><input type="radio" name="q1" value="C"> C. 8,9 m/s²</label>
+                <label><input type="radio" name="q1" value="D"> D. 12 m/s²</label>
+            </div>
+        </div>
+
+        <div class="question-box">
+            <p>2. Rumus dari hukum kedua Newton adalah...</p>
+            <div class="options">
+                <label><input type="radio" name="q2" value="A"> A. F = m.a</label>
+                <label><input type="radio" name="q2" value="B"> B. E = mc²</label>
+                <label><input type="radio" name="q2" value="C"> C. V = I.R</label>
+                <label><input type="radio" name="q2" value="D"> D. P = W/t</label>
+            </div>
+        </div>
+
+        <div class="navigation-buttons">
+            <button type="button" onclick="submitQuiz()">Selesai Ujian</button>
+        </div>
+    </form>
+
+    <div id="result-box">
+        <h3>Hasil Ujian Anda:</h3>
+        <p>Anda mendapatkan **<span id="score">0</span>** poin dari **2** soal.</p>
+    </div>
+</div>
+
+<script src="script.js"></script> </body>
+</html>
